@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<rect class="w" x="10" y="14" width="44" height="22" rx="2" />
+<text class="m" x="32" y="29" >text</text>
+<rect class="w" x="10" y="47" width="44" height="22" rx="2" />
+<text class="m" x="32" y="62" >image</text>
+<rect class="w" x="10" y="80" width="44" height="22" rx="2" />
+<text class="m" x="32" y="95" >audio</text>
+<path class="l" d="M54 25L79 48" marker-end="url(#h)"/><path class="l" d="M54 58H79" marker-end="url(#h)"/><path class="l" d="M54 91L79 68" marker-end="url(#h)"/>
+<rect class="f" x="80" y="38" width="40" height="40" rx="2" />
+<text class="m" x="100" y="55" >Metal</text>
+<text class="m" x="100" y="68" >kernels</text>
+<path class="l" d="M120 58L136 58" marker-end="url(#h)" />
+<path class="l" d="M142 18V100H192" marker-end="url(#h)" marker-start="url(#h)"/>
+<circle cx="166" cy="50" r="17" class="d"/><circle cx="160" cy="46" r="3.6" fill="#3a72b5"/><circle cx="173" cy="49" r="3.6" fill="#c8372d"/><circle cx="165" cy="58" r="3.6" fill="#555"/><circle cx="154" cy="87" r="2.6" fill="#bbb"/><circle cx="180" cy="84" r="2.6" fill="#bbb"/>
+<text class="cap" x="100" y="124">One shared space for all three</text>
+</svg>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peter Marelas</title>
+  <meta name="description" content="Peter Marelas leads product strategy at New Relic. Patents, open source, writing and talks on AI, observability, security and data protection.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231772d0'/%3E%3Ctext x='16' y='21.5' font-family='Helvetica,Arial,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3EPM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <div>
+      <h1>Peter Marelas</h1>
+      <p>I am Senior Director of Product Management, Strategy and Differentiation at <a class="nowrap" href="https://newrelic.com"><strong>New Relic</strong></a>, where I lead product strategy across the observability portfolio and the AI transformation of how we develop our products. I am based in Melbourne, Australia.</p>
+      <p>Before that I was New Relic's Field CTO for Asia Pacific and Japan, and its Chief Architect for Asia Pacific. I spent the ten years to 2021 at EMC and Dell Technologies, the last four as CTO for Data Protection Solutions in Asia Pacific and Japan. I am an inventor on <a href="#work">14 US patents</a> from that time, covering deduplication, threat detection and machine learning for backup. Earlier I designed storage, backup and recovery systems at Telstra, VERITAS and StorageTek.</p>
+      <p>As a security consultant in the 1990s I found two UNIX root vulnerabilities that became AusCERT advisories (<a class="nowrap" href="https://seclists.org/bugtraq/1997/Jan/23">AA-96.03</a> and <a class="nowrap" href="https://seclists.org/bugtraq/1997/Dec/40">AA-97.29</a>). I still write code: in 2026 I ported five speech, embedding and language models to Swift and Metal, so that they run on the GPU of a Mac. I hold a Master's in Data Science, with distinction, from James Cook University.</p>
+      <nav class="profile-links" aria-label="Profile links">
+        <ul>
+          <li><a href="https://www.linkedin.com/in/peter-marelas">LinkedIn</a></li>
+          <li><a href="https://github.com/maralski">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=o0oEW8wAAAAJ&amp;hl=en">Scholar</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#talks">Talks</a></li>
+          <li><a href="#experience">Experience</a></li>
+        </ul>
+      </nav>
+    </div>
+    <img class="portrait" src="images/peter-marelas.jpg" width="213" height="213" alt="Peter Marelas speaking on stage">
+  </header>
+
+  <section id="work">
+    <h2>Selected Work</h2>
+    <p class="intro">Patents from my years at EMC and Dell Technologies, the open source I write now, and two UNIX security advisories.</p>
+    <div class="facts">
+      <span><strong>14</strong> US patents, granted 2019 to 2023</span>
+      <span><strong>5</strong> AI models ported to Swift and Metal in 2026</span>
+      <span><strong>2</strong> AusCERT advisories, 1996 and 1997</span>
+    </div>
+
+    <div class="controls" id="work-controls" hidden>
+      <div class="pills" role="group" aria-label="Show">
+        <button type="button" data-topic="all" aria-pressed="true">All work</button>
+        <button type="button" data-topic="patents" aria-pressed="false">Patents</button>
+        <button type="button" data-topic="code" aria-pressed="false">Open source</button>
+        <button type="button" data-topic="ai" aria-pressed="false">AI</button>
+        <button type="button" data-topic="security" aria-pressed="false">Security</button>
+        <button type="button" data-topic="data" aria-pressed="false">Data protection</button>
+      </div>
+      <input type="search" id="work-search" placeholder="Search work" aria-label="Search work" autocomplete="off">
+      <select id="work-sort" aria-label="Sort work">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+      </select>
+    </div>
+    <p class="count" id="work-count" role="status" hidden></p>
+
+    <!-- Newest first. data-topics decides which buttons show an entry: patents, code, ai, security, data. -->
+    <ul id="work-list">
+
+      <li class="work" data-topics="code ai">
+        <img src="figures/dory2-metal.svg" width="200" height="132" alt="Diagram: a word passes through the model's middle layers one to four times.">
+        <div>
+          <h3><a href="https://github.com/maralski/dory2-metal">dory2-metal</a></h3>
+          <p class="meta">Swift and Metal, December 2026</p>
+          <p class="about">Runs Nemotron-Labs Dory2.0-4B, NVIDIA's reasoning model of four billion parameters, on the GPU of a Mac without Python, MLX or llama.cpp. It is a command-line program, a Swift package and a server that speaks the OpenAI, Anthropic and Ollama APIs. Each request can choose how many times the model loops through its middle layers, trading speed for a better answer.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="code ai">
+        <img src="figures/dramatis.svg" width="200" height="132" alt="Diagram: three coding agents, each with its own voice.">
+        <div>
+          <h3><a href="https://github.com/maralski/dramatis">dramatis</a></h3>
+          <p class="meta">macOS app in Swift, December 2026</p>
+          <p class="about">Gives each coding agent its own voice, so you can tell by ear which one has finished and which one needs your permission. The speech is made on the Mac, with no account and no key.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="code ai">
+        <img src="figures/tts-ports.svg" width="200" height="132" alt="Diagram: text goes through the Breeze, Ming or Drama model and comes out as speech.">
+        <div>
+          <h3><a href="https://github.com/maralski/breeze-tts">BreezeTTS</a>, <a href="https://github.com/maralski/ming-tts">MingTTS</a> and <a href="https://github.com/maralski/drama-tts">DramaTTS</a></h3>
+          <p class="meta">Swift and Metal, November 2026</p>
+          <p class="about">Three text-to-speech models on Apple silicon: BreezeBlue's Breeze TTS 2, inclusionAI's Ming-3.0 and Fish Audio's Drama 3. Each port is a Swift library and a command-line tool that can design a voice from a description or clone one from a recording.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="code ai">
+        <img src="figures/drama-studio.svg" width="200" height="132" alt="Diagram: a Mac app window with a script and its waveform, connected to an HTTP API and MCP.">
+        <div>
+          <h3><a href="https://github.com/maralski/drama-studio">Drama Studio</a></h3>
+          <p class="meta">macOS app in Swift and Metal, October 2026</p>
+          <p class="about">A native Mac app that turns scripts into speech on the machine itself, with an HTTP API and an MCP server. The larger of its two engines, Drama 3, has a mixture-of-experts backbone of 35 billion parameters that runs on hand-written Metal kernels.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="code ai">
+        <img src="figures/gemma-embed.svg" width="200" height="132" alt="Diagram: text, image and audio go through Metal kernels into one shared space.">
+        <div>
+          <h3><a href="https://github.com/maralski/gemma-embed-swift">GemmaEmbed</a></h3>
+          <p class="meta">Swift and Metal, October 2026</p>
+          <p class="about">A Swift package with no dependencies that runs Google's EmbeddingGemma 2 on its own Metal kernels, putting text, images and audio in one vector space. Its embeddings match llama.cpp's to a cosine similarity of 0.99999 for text and images and 0.99998 for audio.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="code ai">
+        <img src="figures/zoomgpt.svg" width="200" height="132" alt="Diagram: a transcript beside a question and an answer." loading="lazy">
+        <div>
+          <h3><a href="https://github.com/maralski/zoomgpt">ZoomGPT</a></h3>
+          <p class="meta">Python, August 2023</p>
+          <p class="about">Upload the transcript of a Zoom meeting and ask questions about it. Works with OpenAI, Azure OpenAI or Anthropic Claude.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents data">
+        <img src="figures/cloud-vault.svg" width="200" height="132" alt="Diagram: a snapshot in a public cloud is copied to a vault with a different owner, sending only new data." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US11436190B2/en">Vaulting data from a public cloud</a></h3>
+          <p class="meta">US patents, granted 2022 and 2023. Sole inventor.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US11436190B2/en">US 11,436,190</a><a href="https://patents.google.com/patent/US11829325B2/en">US 11,829,325</a></p>
+          <p class="about">Copies a customer's cloud snapshots into a vault owned by a different company, so the data survives if the cloud provider fails or is attacked. Small services on each side deduplicate the data and, after the first copy, send only what has changed.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents data">
+        <img src="figures/similarity.svg" width="200" height="132" alt="Diagram: a grid of hashes, one row per object, is averaged down each column into a single row." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US11314598B2/en">Method for approximating similarity between objects</a></h3>
+          <p class="meta">US patent, granted 2022. Sole inventor.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US11314598B2/en">US 11,314,598</a></p>
+          <p class="about">Boils the hashes of many objects down to one short vector, so two large sets of data can be compared without comparing every object in them. A backup system can use it to place new data on the node that already holds the most similar data.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents ai data">
+        <img src="figures/ml-backup.svg" width="200" height="132" alt="Diagram: a bar for each scheduled backup job shows its chance of failure, and one bar crosses the line." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US11061780B1/en">Applying machine-learning to optimize the operational efficiency of data backup systems</a></h3>
+          <p class="meta">US patent, granted 2021. With Aruna Kolluru.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US11061780B1/en">US 11,061,780</a></p>
+          <p class="about">Trains a model on past backup jobs, then predicts how likely each scheduled job is to fail in the next backup window, so that an operator can fix it before it runs.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents data">
+        <img src="figures/protection-pool.svg" width="200" height="132" alt="Diagram: data is classified, then sent to one of three storage pools." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US10943016B2/en">System and method for managing data including identifying a data protection pool based on a data classification analysis</a></h3>
+          <p class="meta">US patent, granted 2021. With Anand Rudrabhatla.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US10943016B2/en">US 10,943,016</a></p>
+          <p class="about">Works out what kind of data a customer is storing, how sensitive it is, how long it must be kept and where it lives, then sends it to the protection pool that suits it.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents ai security data">
+        <img src="figures/copy-verification.svg" width="200" height="132" alt="Diagram: good copies sit close together inside a circle and a changed copy sits far outside it." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US10659483B1/en">Automated agent for data copies verification</a></h3>
+          <p class="meta">US patents, granted 2020. Sole inventor.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US10659483B1/en">US 10,659,483</a><a href="https://patents.google.com/patent/US10664619B1/en">US 10,664,619</a></p>
+          <p class="about">Uses machine learning to check whether copies of a data set have been tampered with, by comparing each new copy with one already verified. The second patent adds corrective actions that limit the spread of the damage.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents data">
+        <img src="figures/user-level.svg" width="200" height="132" alt="Diagram: three users share one store and only the second user's data is encrypted." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US10649974B1/en">User-level processes in a shared multi-tenant de-duplication system</a></h3>
+          <p class="meta">US patent, granted 2020. Sole inventor.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US10649974B1/en">US 10,649,974</a></p>
+          <p class="about">A companion to the fine-grained de-duplication patents. It uses each user's own salt to run work such as encryption on that user's data alone, even when many users share one store.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents security data">
+        <img src="figures/io-inspection.svg" width="200" height="132" alt="Diagram: writes are inspected in a buffer between the host and storage, and a bad one triggers a snapshot or a halt." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US10586052B1/en">Input/output (I/O) inspection methods and systems to detect and defend against cybersecurity threats</a></h3>
+          <p class="meta">US patent, granted 2020. Sole inventor.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US10586052B1/en">US 10,586,052</a></p>
+          <p class="about">Inspects data while it is still in a storage system's write buffer. If a segment looks like a threat such as ransomware, the system acts before the data is stored, for example by taking a snapshot, breaking replication or halting I/O.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="patents data">
+        <img src="figures/salted-dedup.svg" width="200" height="132" alt="Diagram: the same chunk of data, salted for two users, gives two different hashes." loading="lazy">
+        <div>
+          <h3><a href="https://patents.google.com/patent/US10380098B1/en">Fine-grained shared multi-tenant de-duplication system</a></h3>
+          <p class="meta">US patents, granted 2019 to 2023. Sole inventor.</p>
+          <p class="links"><a href="https://patents.google.com/patent/US10380098B1/en">US 10,380,098</a><a href="https://patents.google.com/patent/US11200224B2/en">US 11,200,224</a><a href="https://patents.google.com/patent/US11663194B2/en">US 11,663,194</a><a href="https://patents.google.com/patent/US11663195B2/en">US 11,663,195</a><a href="https://patents.google.com/patent/US11663196B2/en">US 11,663,196</a></p>
+          <p class="about">Adds a user-specific salt to each chunk of data before hashing it. Many customers can then share one deduplicating store without their data ever matching, and each can be billed for the space they really use. Later patents in the family use salts to expire old data.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="code security">
+        <img src="figures/cgi-encryptform.svg" width="200" height="132" alt="Diagram: a server encrypts form state into a hidden field and decrypts it when the form comes back." loading="lazy">
+        <div>
+          <h3><a href="https://metacpan.org/pod/CGI::EncryptForm">CGI::EncryptForm</a></h3>
+          <p class="meta">Perl module on CPAN, October 1999</p>
+          <p class="about">Lets a web application keep its state in the user's browser and still trust it when it comes back. The data travels in the form as one encrypted string, so it cannot be altered along the way.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="security">
+        <img src="figures/statd.svg" width="200" height="132" alt="Diagram: input runs past the end of a buffer and overwrites the return address." loading="lazy">
+        <div>
+          <h3><a href="https://seclists.org/bugtraq/1997/Dec/40">statd Buffer Overrun Vulnerability</a></h3>
+          <p class="meta">AusCERT AA-97.29, reissued as CERT CA-97.26, December 1997</p>
+          <p class="about">An overrun in statd, the UNIX daemon behind NFS lock recovery, that let local and remote attackers gain root. I found it while working as a security consultant. The advisory thanks me and my colleague Tim MacKenzie by name.</p>
+        </div>
+      </li>
+
+      <li class="work" data-topics="security">
+        <img src="figures/flexlm.svg" width="200" height="132" alt="Diagram: a terminal where a guest user becomes root." loading="lazy">
+        <div>
+          <h3><a href="https://seclists.org/bugtraq/1997/Jan/23">Multi-platform Unix FLEXlm Vulnerabilities</a></h3>
+          <p class="meta">AusCERT AA-96.03, reissued as CERT CA-97.01, September 1996</p>
+          <p class="about">FLEXlm, the licence manager that many vendors shipped with their UNIX products, often ran as root when it did not need to, and a local user could use it to gain root. The advisory thanks me by name.</p>
+        </div>
+      </li>
+
+    </ul>
+    <p class="empty" id="work-empty" hidden>Nothing here matches. Try another word, or choose All work.</p>
+  </section>
+
+  <section id="systems">
+    <h2>Selected Systems &amp; Products</h2>
+    <ul class="systems">
+      <li>
+        <strong>AI for product teams</strong>
+        <p>Lead the AI transformation of New Relic's product development lifecycle. Built two internal AI systems, one that supports product strategy and one that keeps the roadmap material current.</p>
+      </li>
+      <li>
+        <strong>AI evaluation</strong>
+        <p>Led, from the product side and working with engineering, a simulated environment for testing AI models against controlled failures.</p>
+      </li>
+      <li>
+        <strong>Applied problem solving</strong>
+        <p>Developed a repeatable way to investigate incidents by watching incident response teams at work. Taught it as a workshop and presented it at AWS Summit Sydney in 2024 (<a href="https://www.youtube.com/watch?v=y1sVfWef-RI">video</a>).</p>
+      </li>
+      <li>
+        <strong>Observability maturity</strong>
+        <p>Created the maturity model New Relic used to assess customers, and its first tool for estimating how much data a customer will send.</p>
+      </li>
+      <li>
+        <strong>Machine learning at Dell</strong>
+        <p>Brought to market Dell's first customer-facing SaaS that used machine learning on usage patterns, with a crowd-sourced benchmark and recommendations.</p>
+      </li>
+      <li>
+        <strong>Recovery at Telstra</strong>
+        <p>Chief architect for high availability and disaster recovery on Telstra's transformation while at VERITAS. Later, as Telstra's Lead Storage Architect, built the recovery model for its 20 most business-critical applications.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="writing">
+    <h2>Selected Writing</h2>
+    <p class="intro">Mostly on AI, observability and security.</p>
+    <ul class="dated">
+      <li><span class="when">May 2026</span><p><a href="https://www.linkedin.com/pulse/why-ai-sres-need-probability-earn-trust-enable-peter-marelas-qkmoc">Why AI SREs need probability to earn trust and enable autonomous operations</a>, <span class="where">LinkedIn</span></p></li>
+      <li><span class="when">Feb 2026</span><p><a href="https://www.linkedin.com/pulse/ai-approaching-its-reasoning-breakthrough-heres-what-means-njfpe">AI is approaching its reasoning breakthrough. Here's what that means for observability</a>, <span class="where">New Relic Observer</span></p></li>
+      <li><span class="when">Dec 2025</span><p><a href="https://www.linkedin.com/pulse/iterative-refinement-how-poetiq-achieved-ai-reasoning-peter-marelas-zdzec">Iterative Refinement: How Poetiq Achieved State-of-the-Art AI Reasoning</a>, <span class="where">LinkedIn</span></p></li>
+      <li><span class="when">Nov 2025</span><p><a href="https://chiefit.me/why-observability-will-define-digital-resilience-in-2026/">Why Observability Will Define Digital Resilience in 2026</a>, <span class="where">Chief IT</span></p></li>
+      <li><span class="when">Sep 2025</span><p><a href="https://www.linkedin.com/pulse/observing-ai-agents-why-matters-where-industry-going-new-relic-inc--pfogc">Observing AI agents: Why it matters and where the industry is going</a>, <span class="where">New Relic Observer</span></p></li>
+      <li><span class="when">Feb 2025</span><p><a href="https://technode.global/2025/02/13/trust-and-observability-in-the-age-of-ai-driven-automation/">Trust and observability in the age of AI-driven automation</a>, <span class="where">TNGlobal</span></p></li>
+      <li><span class="when">Oct 2024</span><p><a href="https://newrelic.com/blog/news/insights-2024-observability-forecast">The Role of Observability within Organizations is Changing</a>, <span class="where">New Relic blog</span></p></li>
+      <li><span class="when">Jul 2024</span><p><a href="https://www.frontier-enterprise.com/reimagining-a-new-era-of-incident-response-as-llms-advance/">Reimagining a new era of incident response as LLMs advance</a>, <span class="where">Frontier Enterprise</span></p></li>
+      <li><span class="when">Feb 2024</span><p><a href="https://technode.global/2024/02/01/the-evolving-landscape-of-ai-how-oservability-is-shaping-the-future-of-llms/">The evolving landscape of AI: How observability is shaping the future of LLMs</a>, <span class="where">TNGlobal</span></p></li>
+      <li><span class="when">Oct 2023</span><p><a href="https://itbrief.asia/story/defining-effective-service-level-indicators-and-objectives">Defining effective service level indicators and objectives</a>, <span class="where">IT Brief</span></p></li>
+      <li><span class="when">Jul 2023</span><p><a href="https://www.technologydecisions.com.au/content/it-management/article/fastest-growing-ai-skills-in-the-australian-market-480028147">Fastest-growing AI skills in the Australian market</a>, <span class="where">Technology Decisions</span></p></li>
+      <li><span class="when">Jul 2023</span><p><a href="https://www.frontier-enterprise.com/how-generative-ai-can-empower-developers-to-shift-left/">How generative AI can empower developers to shift left</a>, <span class="where">Frontier Enterprise</span></p></li>
+      <li><span class="when">Feb 2023</span><p><a href="https://itbrief.asia/story/how-change-tracking-can-foster-a-blameless-culture-and-reduce-the-impact-of-it-downtime">How change tracking can foster a blameless culture and reduce the impact of IT downtime</a>, <span class="where">IT Brief</span></p></li>
+      <li><span class="when">Dec 2022</span><p><a href="https://www.cxotoday.com/cxo-bytes/2023-observability-trends-and-predictions/">2023 Observability Trends and Predictions</a>, <span class="where">CXOToday</span></p></li>
+      <li><span class="when">Nov 2022</span><p><a href="https://securitybrief.asia/story/security-the-missing-golden-signal-in-world-class-observability">Security: The missing 'golden signal' in world-class observability</a>, <span class="where">SecurityBrief</span></p></li>
+      <li><span class="when">Sep 2022</span><p><a href="https://www.frontier-enterprise.com/how-to-make-the-jump-to-a-unified-observability-platform/">How to make the jump to a unified observability platform</a>, <span class="where">Frontier Enterprise</span></p></li>
+      <li><span class="when">Jul 2022</span><p><a href="https://cfotech.asia/story/why-observability-is-key-to-modern-application-architectures">Why observability is key to modern application architectures</a>, <span class="where">CFOtech</span></p></li>
+      <li><span class="when">May 2022</span><p><a href="https://itbrief.asia/story/the-importance-of-service-level-management-to-customer-experience">The importance of service level management to customer experience</a>, <span class="where">IT Brief</span></p></li>
+      <li><span class="when">Mar 2022</span><p><a href="https://itbrief.asia/story/four-steps-to-creating-a-digital-transformation-roadmap">Four steps to creating a digital transformation roadmap</a>, <span class="where">IT Brief</span></p></li>
+      <li><span class="when">Dec 2021</span><p><a href="https://www.computerworld.com/article/1616457/creating-a-continuous-cycle-of-improvement-with-observability.html">Creating a continuous cycle of improvement with observability</a>, <span class="where">Computerworld, sponsored by New Relic</span></p></li>
+      <li><span class="when">Nov 2021</span><p><a href="https://itbrief.asia/story/how-to-create-high-performance-tech-teams">How to create high performance tech teams</a>, <span class="where">IT Brief</span></p></li>
+      <li><span class="when">Sep 2020</span><p><a href="https://www.homeaffairs.gov.au/reports-and-pubs/files/critical-infrastructure-consultation-submissions/Submission-102-Dell-Technologies.PDF">Protecting Critical Infrastructure and Systems of National Significance</a>, with Melissa Osborne, <span class="where">Dell Technologies' submission to the Australian Government</span></p></li>
+      <li><span class="when">Jun 2019</span><p><a href="https://web.archive.org/web/20190716212257/https://www.beebotech.com.au/2019/06/a-deep-neural-network-can-learn-a-better-version-of-itself/">A deep neural network can learn a better version of itself</a>, <span class="where">my blog, archived</span></p></li>
+      <li><span class="when">Dec 2018</span><p><a href="https://web.archive.org/web/20191020011554/https://blog.dellemc.com/en-us/best-practices-robust-vmware-data-protection-in-ever-growing-data-environment/">Best Practices for Robust VMware Data Protection in an Ever Growing Data Environment</a>, with Jason Tolu, <span class="where">Dell EMC blog, archived</span></p></li>
+      <li><span class="when">Jan 2015</span><p><a href="https://web.archive.org/web/20160321091121/http://www.beebotech.com.au/2015/01/data-protection-for-hadoop-environments/">Data Protection for Hadoop Environments</a>, <span class="where">my blog, archived</span></p></li>
+      <li><span class="when">Oct 2013</span><p><a href="https://www.dell.com/community/en/conversations/general-discussion/backup-appliance-deduplication-efficiencies-and-capacity-planning-demystified/647f3b63f4ccf8a8de2840f4">Backup Appliance Deduplication Efficiencies and Capacity Planning Demystified</a>, <span class="where">EMC Knowledge Sharing</span></p></li>
+    </ul>
+  </section>
+
+  <section id="talks">
+    <h2>Selected Talks &amp; Interviews</h2>
+    <ul class="dated">
+      <li><span class="when">Oct 2026</span><p><strong>Melbourne Engineering and DevOps Summit</strong>, When AI Breaks: Who Sees It, Who Owns It, Who Fixes It? (<a href="https://www.clutchevents.co/events/melbourne-engineering-and-devops-summit-2026">panel</a>)</p></li>
+      <li><span class="when">Aug 2026</span><p><strong>TechFinitive</strong>, interview on getting an organisation ready for AI (<a href="https://www.techfinitive.com/interviews/peter-marelas-senior-director-of-product-management-at-new-relic/">read</a>)</p></li>
+      <li><span class="when">2026</span><p><strong>New Relic Advance</strong>, Stop the Fire Drill: Investigate at Machine Speed, with Camden Swita (<a href="https://newrelic.com/event/new-relic-advance-amer">event</a>)</p></li>
+      <li><span class="when">Mar 2025</span><p><strong>Sydney Cloud Native Development Summit</strong>, Maximising Performance and Observability (<a href="https://www.clutchevents.co/events/sydney-cloud-native-development-summit-2025">panel</a>)</p></li>
+      <li><span class="when">2024</span><p><strong>AWS Summit Sydney</strong>, Mastering the Art of Problem Solving for Engineers (<a href="https://www.youtube.com/watch?v=y1sVfWef-RI">video</a>)</p></li>
+      <li><span class="when">Oct 2023</span><p><strong>SME Channels</strong>, interview on generative AI and the future of observability in India (<a href="https://smechannels.com/in-depth-interview-generative-ai-and-the-future-of-observability-in-india/">read</a>)</p></li>
+      <li><span class="when">Oct 2023</span><p><strong>Apidays Australia</strong>, How we built our Generative AI assistant: New Relic Grok (<a href="https://www.youtube.com/watch?v=Lck6jYkg7ys">video</a>)</p></li>
+      <li><span class="when">Aug 2023</span><p><strong>FutureStack Melbourne</strong>, AI and more accessible observability (<a href="https://itwire.com/business-it-news/enterprise-solutions/ai-to-drive-more-accessible-observability-new-relic">iTWire report</a>)</p></li>
+      <li><span class="when">Jul 2023</span><p><strong>Unpixelated Talks</strong>, episode 1 (<a href="https://www.youtube.com/watch?v=OXFCAQz2eUU">podcast</a>)</p></li>
+      <li><span class="when">2022</span><p><strong>FutureStack Bangalore</strong>, Observability Excellence: Lessons from the Field (<a href="https://www.youtube.com/watch?v=jKACQ6IUfoQ">video</a>)</p></li>
+      <li><span class="when">2022</span><p><strong>FutureStack Bangalore</strong>, How New Relic Migrated to &amp; Operates on The Cloud (<a href="https://www.youtube.com/watch?v=9X4xzEiyCE8">video</a>)</p></li>
+      <li><span class="when">May 2020</span><p><strong>ISMG</strong>, Backing Up Data: How to Prepare for Disaster (<a href="https://gdpr.inforisktoday.com/backing-up-data-how-to-prepare-for-disaster-a-14250">video interview</a>)</p></li>
+      <li><span class="when">2015</span><p>Data Protection for Hadoop Environments (<a href="https://www.slideshare.net/slideshow/data-protection-for-hadoop-environments/49481382">slides</a>)</p></li>
+      <li><span class="when">Aug 2014</span><p><strong>VMworld</strong>, Under the hood of VDPA and Data Domain (<a href="https://www.youtube.com/watch?v=2M-FYXPTHKs">video</a>)</p></li>
+      <li><span class="when">Jun 1998</span><p><strong>ISP.au</strong>, Scaling Squid Servers (<a href="https://web.archive.org/web/19981205152654/http://www.phase-one.com.au:80/presentations/squid/sld001.htm">slides, archived</a>)</p></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ul class="dated">
+      <li><span class="when">2025–now</span><p><strong>New Relic</strong>, Senior Director, Product Management, Strategy and Differentiation</p></li>
+      <li><span class="when">2024</span><p><strong>New Relic</strong>, Field Chief Technology Officer, Asia Pacific and Japan</p></li>
+      <li><span class="when">2021–2024</span><p><strong>New Relic</strong>, Chief Architect, Asia Pacific, and also Head of Technical Specialists from 2023</p></li>
+      <li><span class="when">2017–2021</span><p><strong>Dell Technologies</strong>, CTO, Data Protection Solutions, Asia Pacific and Japan</p></li>
+      <li><span class="when">2016–2017</span><p><strong>Dell Technologies</strong>, Senior Consultant, Software Engineering, Office of the CTO</p></li>
+      <li><span class="when">2011–2016</span><p><strong>EMC</strong>, Advisory then Principal Systems Engineer, Data Protection Solutions, Asia Pacific and Japan, and the division's Chief Architect for the region from 2015</p></li>
+      <li><span class="when">2008–2011</span><p><strong>Telstra</strong>, Lead Storage Architect</p></li>
+      <li><span class="when">2004–2008</span><p><strong>VERITAS Software</strong>, later Symantec, Lead Technical Architect, Consulting Services</p></li>
+      <li><span class="when">2001–2004</span><p><strong>StorageTek</strong>, Solution Architect, Professional Services</p></li>
+      <li><span class="when">1995–2001</span><p><strong>The Fulcrum Consulting Group</strong>, Senior Consultant, with six months at eChoice as Infrastructure Engineer in 1999</p></li>
+      <li><span class="when">1995</span><p><strong>Internet Interface Systems</strong>, System and Network Administrator</p></li>
+    </ul>
+  </section>
+
+  <section id="honours">
+    <h2>Selected Honours &amp; Awards</h2>
+    <ul class="dated">
+      <li><span class="when">2024</span><p>New Relic Global Voice of the Field</p></li>
+      <li><span class="when">2023</span><p>New Relic Sales Club</p></li>
+      <li><span class="when">2020</span><p>Dell Technologies Global AI Hackathon, fifth place in the expert track</p></li>
+      <li><span class="when">2020</span><p>Dell Technologies Top Executive Briefing Program Discussion Leader, Asia Pacific and Japan</p></li>
+      <li><span class="when">2014</span><p>EMC Data Protection and Availability Division, Top Systems Engineer of the Year, Asia Pacific and Japan</p></li>
+      <li><span class="when">2013</span><p>EMC Data Protection and Availability Division, Top Technical Architect of the Year, Asia Pacific and Japan</p></li>
+      <li><span class="when">2013</span><p>EMC President's Club and Global BRS David Shin Award</p></li>
+      <li><span class="when">2012</span><p>EMC BRS Top Technical Architect, Asia Pacific and Japan</p></li>
+      <li><span class="when">2007</span><p>Symantec Star for Customer-Driven Trust, Innovation and Action</p></li>
+      <li><span class="when">2002</span><p>StorageTek Masters Club</p></li>
+      <li><span class="when">2001, 2002</span><p>StorageTek Professional Services Representative of the Year, Australia and New Zealand</p></li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education &amp; Certifications</h2>
+    <ul class="dated">
+      <li><span class="when">2025</span><p>Master's in Data Science, with distinction, James Cook University</p></li>
+      <li><span class="when">2023</span><p>Postgraduate Diploma in Data Science, James Cook University</p></li>
+      <li><span class="when">2021</span><p>Graduate Certificate in Data Science, James Cook University</p></li>
+      <li><span class="when">2019</span><p>Google Certified Data Engineer</p></li>
+      <li><span class="when">2017</span><p>Udacity Nanodegree in Deep Learning</p></li>
+      <li><span class="when">2015</span><p>TOGAF</p></li>
+      <li><span class="when">2006</span><p>PRINCE2 Practitioner</p></li>
+    </ul>
+  </section>
+
+  <section id="early-internet">
+    <h2>Early Internet</h2>
+    <p>I started out in 1995, running systems and networks for a Melbourne internet provider. By 1997 I had a site of my own, <a class="nowrap" href="https://web.archive.org/web/19970406131415/http://www.phase-one.com.au:80/">phase-one.com.au</a>, for my Solaris, UNIX and firewall work, and I was posting to the squid-users mailing list about how to scale web caches. The Wayback Machine has kept the site, and the slides from <a href="https://web.archive.org/web/19981205152654/http://www.phase-one.com.au:80/presentations/squid/sld001.htm">Scaling Squid Servers</a>, a talk I gave at the ISP.au conference in 1998.</p>
+  </section>
+
+  <footer>
+    <span>Peter Marelas</span>
+    <span>Design inspired by <a href="https://jonbarron.info/">Jon Barron's</a> academic homepage.</span>
+  </footer>
+
+</main>
+</body>
+</html>

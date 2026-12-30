@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<rect x="14" y="14" width="36" height="26" class="b"/><text class="m" x="32" y="30.5" style="fill:#fff">salt A</text><rect class="w" x="50" y="14" width="42" height="26" rx="0" />
+<text class="m" x="71" y="30.5" >chunk</text>
+<path class="l" d="M92 27L122 27" marker-end="url(#h)" />
+<text class="m" x="107" y="22" >hash</text>
+<rect x="124" y="14" width="60" height="26" class="b"/><text class="mono m" x="154" y="30.5" style="fill:#fff">7f3a91</text><rect x="14" y="72" width="36" height="26" class="g"/><text class="m" x="32" y="88.5" style="fill:#222">salt B</text><rect class="w" x="50" y="72" width="42" height="26" rx="0" />
+<text class="m" x="71" y="88.5" >chunk</text>
+<path class="l" d="M92 85L122 85" marker-end="url(#h)" />
+<text class="m" x="107" y="80" >hash</text>
+<rect x="124" y="72" width="60" height="26" class="g"/><text class="mono m" x="154" y="88.5" style="fill:#222">c20e58</text><text class="m" x="154" y="61" style="font-size:20px">&#8800;</text>
+<path class="d" d="M71 42V70"/><text class="" x="77" y="60" >same data</text>
+<text class="cap" x="100" y="124">Tenants never share a match</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<rect class="g" x="10" y="46" width="44" height="40" rx="2" />
+<rect class="f" x="74" y="46" width="52" height="40" rx="2" />
+<rect class="g" x="146" y="46" width="44" height="40" rx="2" />
+<text class="m" x="32" y="63" >first</text>
+<text class="m" x="32" y="76" >layers</text>
+<text class="m" x="100" y="63" >middle</text>
+<text class="m" x="100" y="76" >layers</text>
+<text class="m" x="168" y="63" >last</text>
+<text class="m" x="168" y="76" >layers</text>
+<path class="l" d="M54 66L73 66" marker-end="url(#h)" />
+<path class="l" d="M126 66L145 66" marker-end="url(#h)" />
+<path d="M118 46C120 18 80 18 82 45" fill="none" stroke="#3a72b5" stroke-width="1.6" marker-end="url(#hb)"/>
+<text class="m tb" x="100" y="17" >1 to 4 loops</text>
+<text class="cap" x="100" y="124">Every request picks its own loops</text>
+</svg>

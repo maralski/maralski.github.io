@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<path class="w" d="M14 12H62L76 26V104H14Z"/><path class="l" d="M62 12V26H76"/><path d="M22 36h8" stroke="#3a72b5" stroke-width="2.4"/><path d="M34 36h34" stroke="#999" stroke-width="2.4"/><path d="M22 46h8" stroke="#3a72b5" stroke-width="2.4"/><path d="M34 46h28" stroke="#999" stroke-width="2.4"/><path d="M22 56h8" stroke="#3a72b5" stroke-width="2.4"/><path d="M34 56h34" stroke="#999" stroke-width="2.4"/><path d="M22 66h8" stroke="#3a72b5" stroke-width="2.4"/><path d="M34 66h22" stroke="#999" stroke-width="2.4"/><path d="M22 76h8" stroke="#3a72b5" stroke-width="2.4"/><path d="M34 76h32" stroke="#999" stroke-width="2.4"/><path d="M22 86h8" stroke="#3a72b5" stroke-width="2.4"/><path d="M34 86h26" stroke="#999" stroke-width="2.4"/><path class="f" d="M98 18h84a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4h-72l-8 8v-8h-4a4 4 0 0 1-4-4v-18a4 4 0 0 1 4-4z"/><text class="m" x="140" y="35" >Who owns this?</text>
+<path class="w" d="M106 62h76a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4h-4v8l-8-8h-64a4 4 0 0 1-4-4v-28a4 4 0 0 1 4-4z"/><path d="M110 72h66M110 80h58M110 88h40" stroke="#999" stroke-width="2.4"/>
+<text class="cap" x="100" y="124">Questions for a transcript</text>
+</svg>

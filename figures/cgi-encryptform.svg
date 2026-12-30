@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<rect class="g" x="10" y="30" width="52" height="52" rx="2" />
+<text class="m" x="36" y="60" >server</text>
+<rect class="w" x="128" y="18" width="62" height="76" rx="4" />
+<path class="l" d="M128 30H190"/><text class="m" x="159" y="27" >form</text>
+<rect class="w" x="135" y="37" width="48" height="11" rx="2" />
+<rect class="w" x="135" y="53" width="48" height="11" rx="2" />
+<rect x="135" y="69" width="48" height="17" rx="2" class="b"/><path d="M143 77v-2.5a3 3 0 0 1 6 0V77" fill="none" stroke="#fff" stroke-width="1.4"/><rect x="141" y="77" width="10" height="6" rx="1" fill="#fff"/><text x="156" y="81.5" style="fill:#fff" class="mono">a8f3</text>
+<path class="l" d="M62 45L127 45" marker-end="url(#h)" />
+<path class="l" d="M128 69L63 69" marker-end="url(#h)" />
+<text class="m" x="95" y="40" >encrypt</text>
+<text class="m" x="95" y="82" >decrypt</text>
+<text class="cap" x="100" y="124">Encrypted form state, 1999</text>
+</svg>

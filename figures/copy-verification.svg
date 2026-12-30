@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<path class="l" d="M22 10V104H190"/><circle cx="82" cy="58" r="35" class="d"/><circle cx="66" cy="44" r="3.6" fill="#8fb3dc" stroke="#24508a" stroke-width=".8"/><circle cx="98" cy="50" r="3.6" fill="#8fb3dc" stroke="#24508a" stroke-width=".8"/><circle cx="72" cy="74" r="3.6" fill="#8fb3dc" stroke="#24508a" stroke-width=".8"/><circle cx="93" cy="72" r="3.6" fill="#8fb3dc" stroke="#24508a" stroke-width=".8"/><circle cx="61" cy="60" r="3.6" fill="#8fb3dc" stroke="#24508a" stroke-width=".8"/><circle cx="87" cy="40" r="3.6" fill="#8fb3dc" stroke="#24508a" stroke-width=".8"/><circle cx="82" cy="58" r="4.6" fill="#24508a"/><circle cx="160" cy="36" r="4.6" fill="#c8372d"/><path d="M88 57L153 38" stroke="#b3261e" stroke-dasharray="3 2.5" fill="none"/><text class="m tr" x="160" y="25" >changed</text>
+<text class="" x="130" y="91" >good copies</text>
+<path class="l" d="M128 87L104 78" stroke-width=".8"/>
+<text class="cap" x="100" y="124">A tampered copy stands out</text>
+</svg>

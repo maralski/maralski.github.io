@@ -1,0 +1,367 @@
+/* ---------- Base ---------- */
+
+:root {
+  color-scheme: light;
+  --ink: #1f2328;
+  --heading: #111;
+  --muted: #57606a;
+  --link: #1772d0;
+  --link-dark: #0f5299;
+  --line: #d9dee4;
+  --tint: #f6f8fa;
+  --label: 200px; /* width of the left column: figures and system names */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 15px/1.6 Lato, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2 {
+  color: var(--heading);
+  font-weight: 400;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--link-dark);
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 36px 20px 56px;
+}
+
+.page > section {
+  margin-top: 44px;
+  scroll-margin-top: 20px;
+}
+
+h2 {
+  margin-bottom: 10px;
+  font-size: 23px;
+  line-height: 1.4;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.intro {
+  margin-bottom: 14px;
+  text-wrap: pretty;
+}
+
+/* ---------- Introduction ---------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 213px;
+  gap: clamp(28px, 4vw, 40px);
+  align-items: center;
+}
+
+.hero h1 {
+  margin-bottom: 14px;
+  font-size: 33px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.hero p {
+  margin-bottom: 12px;
+  text-wrap: pretty;
+}
+
+.portrait {
+  display: block;
+  width: 213px;
+  height: 213px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.profile-links li:not(:last-child)::after {
+  content: "/";
+  margin: 0 6px;
+  color: #8c959f;
+}
+
+/* ---------- Selected work ---------- */
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--tint);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.facts strong {
+  color: var(--ink);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+}
+
+.pills button,
+.controls input,
+.controls select {
+  min-height: 30px;
+  font: inherit;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.pills button {
+  padding: 3px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--tint);
+  cursor: pointer;
+}
+
+.pills button:hover {
+  border-color: var(--link);
+}
+
+.pills button[aria-pressed="true"] {
+  border-color: var(--link);
+  background: var(--link);
+  color: #fff;
+}
+
+.controls input,
+.controls select {
+  padding: 3px 10px;
+  border: 1px solid #c3cad2;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.controls input {
+  width: 200px;
+}
+
+.count,
+.empty {
+  margin: 10px 0 4px;
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.work {
+  display: grid;
+  grid-template-columns: var(--label) minmax(0, 1fr);
+  gap: 22px;
+  padding: 16px 0;
+}
+
+.work img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+
+.work h3 {
+  font-size: 15.5px;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.meta {
+  font-style: italic;
+}
+
+.links a + a::before {
+  content: "/";
+  display: inline-block;
+  margin: 0 8px;
+  color: #8c959f;
+}
+
+.work .about {
+  margin-top: 5px;
+  text-wrap: pretty;
+}
+
+/* ---------- Lists ---------- */
+
+.systems li {
+  display: grid;
+  grid-template-columns: var(--label) minmax(0, 1fr);
+  gap: 22px;
+}
+
+.systems li + li {
+  margin-top: 12px;
+}
+
+.dated li {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 14px;
+}
+
+.dated li + li {
+  margin-top: 7px;
+}
+
+.dated .when,
+.dated .where {
+  color: var(--muted);
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 20px;
+  margin-top: 52px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 740px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .portrait {
+    width: 168px;
+    height: 168px;
+    margin: 0 auto;
+    order: -1;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+
+  .page {
+    padding-top: 28px;
+  }
+
+  .work,
+  .systems li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .systems li {
+    gap: 0;
+  }
+
+  .work img {
+    max-width: 300px;
+  }
+
+  .work h3 {
+    font-size: 16.5px;
+  }
+
+  .dated li {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .dated .when {
+    font-size: 14px;
+    line-height: 25.6px;
+  }
+}
+
+/* Bigger targets for fingers. 16px stops iOS zooming in on the fields. */
+@media (pointer: coarse) {
+  .pills button,
+  .controls input,
+  .controls select {
+    min-height: 40px;
+    font-size: 16px;
+  }
+
+  .pills button {
+    padding: 6px 15px;
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

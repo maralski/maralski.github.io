@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<path class="l" d="M34 8V90H190"/><rect x="42.0" y="76" width="12" height="14" class="b"/><rect x="60.4" y="68" width="12" height="22" class="b"/><rect x="78.8" y="81" width="12" height="9" class="b"/><rect x="97.2" y="60" width="12" height="30" class="b"/><rect x="115.6" y="18" width="12" height="72" class="r"/><rect x="134.0" y="73" width="12" height="17" class="b"/><rect x="152.4" y="64" width="12" height="26" class="b"/><rect x="170.8" y="79" width="12" height="11" class="b"/><path d="M34 38H190" stroke="#777" stroke-dasharray="3 2.5" fill="none"/><text class="e" x="188" y="33" >fix this first</text>
+<text class="m" transform="translate(24 48) rotate(-90)">chance of failure</text><text class="m" x="112" y="103" >scheduled backup jobs</text>
+<text class="cap" x="100" y="124">Predicts failures before they run</text>
+</svg>

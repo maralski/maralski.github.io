@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" width="200" height="132">
+<style>
+text{font:10px Georgia,"Times New Roman",serif;fill:#222}
+.m{text-anchor:middle}.e{text-anchor:end}
+.cap{font-size:10.5px;font-style:italic;text-anchor:middle}
+.mono{font:9.5px Menlo,Consolas,monospace}
+.w{fill:#fff;stroke:#333}.g{fill:#e9edf2;stroke:#333}.f{fill:#d6e4f5;stroke:#333}.b{fill:#3a72b5;stroke:#24508a}.r{fill:#c8372d;stroke:#8e221b}
+.l{fill:none;stroke:#333}.d{fill:none;stroke:#777;stroke-dasharray:3 2.5}
+.tr{fill:#b3261e}.tb{fill:#24508a}
+</style>
+<defs><marker id="h" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#333"/></marker>
+<marker id="hr" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 6 3 0 6z" fill="#b3261e"/></marker>
+<marker id="hb" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 6 3 0 6z" fill="#24508a"/></marker></defs>
+<rect width="200" height="132" fill="#fff"/>
+<rect x="6" y="12" width="70" height="90" rx="8" class="d"/><text class="m" x="41" y="26" >public cloud</text>
+<path class="f" d="M23 45v32a18.0 5 0 0 0 36 0v-32"/><ellipse class="f" cx="41.0" cy="45" rx="18.0" ry="5"/>
+<text class="m" x="41" y="95" >snapshot</text>
+<rect class="g" x="130" y="12" width="64" height="90" rx="3" />
+<text class="m" x="162" y="26" >vault</text>
+<path class="b" d="M144 45v32a18.0 5 0 0 0 36 0v-32"/><ellipse class="b" cx="162.0" cy="45" rx="18.0" ry="5"/>
+<text class="m" x="162" y="95" >copy</text>
+<path class="l" d="M61 61L142 61" marker-end="url(#h)" stroke-width="1.4"/>
+<text class="m" x="103" y="55" >new data</text>
+<text class="m" x="103" y="74" >only</text>
+<text class="cap" x="100" y="124">Two clouds with two owners</text>
+</svg>
